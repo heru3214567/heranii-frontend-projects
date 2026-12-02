@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Booking Confirmation</title>
+
+<link rel="stylesheet" href="aa.css">
+
+</head>
+
+
+
+<body>
+
+
+<section class="confirmation">
+
+
+<h1>
+🎉 Booking Successful!
+</h1>
+
+
+
+<h2>
+Thank you for choosing Ethiopian Airlines
+</h2>
+
+
+
+<div class="ticket">
+
+
+<p>
+Passenger:
+<strong id="name"></strong>
+</p>
+
+
+<p>
+Flight:
+ET 101
+</p>
+
+
+<p>
+Route:
+Addis Ababa → Dubai
+</p>
+
+
+
+<p>
+Seat:
+<span id="seat"></span>
+</p>
+
+
+
+</div>
+
+
+
+<a href="index.html">
+
+<button>
+Back Home
+</button>
+
+</a>
+
+
+
+</section>
+<button onclick="downloadTicket()">
+Download Ticket
+</button>
+
+
+<script>
+
+document.getElementById("name").innerText =
+localStorage.getItem("passengerName");
+
+
+document.getElementById("seat").innerText =
+localStorage.getItem("seat");
+
+
+</script>
+</body>
+
+</html>

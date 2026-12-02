@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="a">m first interactive website with javasrit</h1>
+    <p id="b"> i am building a web devel0er</p>
+    <button id="c">click</button> <br><br>
+    <label for="string"> Name:</label>
+    <input type="string"  in="us" placeholder="enter ur name">
+    <script>
+        function k(){
+            const x=document.getElementById("us").value;
+            document.getElementById("result").textContent="Hell," + name + "! welcme t herani websie";
+        }
+        k();
+        const b=document.getElementById("c");
+        b.addEventListener("click",
+            function(){
+                document.body.style.backgroundColor="green";
+            }
+        );
+    function  s(){
+        document.getElementById("a").textContent="nw i changed the header";
+        document.getElementById("b").textContent="nw the belw text"
+    }   
+    s();
+    
+    </script>
+    
+</body>
+</html>

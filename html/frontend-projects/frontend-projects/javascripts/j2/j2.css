@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding:0;
+    font-family:'poppins'  sans-serif ;
+    background: rgb(124, 168, 198);
+    box-sizing: border-box;
+    text-align: center;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: #241e20;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.product{
+    width: 90%;
+    max-width: 750px;
+    display: flex;
+     background: #241e20;
+}
+.gallery{
+    flex-basis: 75%;
+    transform: scale(1.08);
+    box-shadow: -10px 5px 10px;
+    position:relative;
+}
+.gallery img{
+    width: 50%;
+    display: block;
+   padding-top: 10px;
+}
+.details{
+    flex-basis: 53%;
+    width: 70%;
+    padding: 40px;
+    padding-left: 60px;
+    box-shadow: -10px 5px 10px ;
+    font-size: 15px;
+    font-weight: 500;
+    color: purple;
+}
+.details h1{
+    color: #333;
+    font-size: 35px;
+}
+.details h2{
+    color: #555;
+    font-size: 30px;
+    font-weight: 600;
+}
+.details h3{
+    color:#00d874;
+    margin-bottom: 20px;
+}
+.details form{
+    font-size: 15px;
+    font-weight:400 ;
+}
+.size-select{
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+.size-select p{
+    width: 77px;;
+}
+.size-select input:checked + span{
+    color: #000;
+    font-weight: 600;
+}
+.size-select input{
+    display: none;
+    align-items: center;
+}
+.size-select span{
+    padding:5px;
+    margin-right:10px;
+    cursor: pointer;
+}
+.color-select{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.color-select p{
+    width: 75px;
+}
+.color-select span{
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 15px;
+    cursor: pointer;
+}
+.color-1{
+    background: red;
+}
+.color-2{
+    background: #00d874;
+}
+.color-3{
+    background: blue;
+}
+.color-4{
+    background: pink;
+}
+.color-select input{
+    display: none;
+}
+.color-select input:checked + span{
+    transform:scale(0.7) ;
+    box-shadow: 0 0 0 4px #fff, 0 0 0 6px #000;
+}
+.quantity-select{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.quantity-select p{
+    width: 75px;
+}
+.quantity-select input{
+    background: #eee;
+    border: 0;
+    outline: 0;
+    padding: 2px 2px 2px 15px;
+    width: 70px;
+    border-radius: 12px;
+    
+}
+form button{
+    background: #2a1bb0;
+    color: #fff;
+    font-size: 17px;
+    width:100%;
+    padding: 10px;
+    border: 0;
+    border-radius: 30px;
+    outline:0;
+    margin-top: 50px;
+    box-shadow: 0 10px 10px rgb(85, 68, 198);
+    cursor: pointer;
+}
+.controls{
+    position: absolute;
+    bottom: 40px;
+    right: 20px;
+}
+.btn{
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ccc;
+    margin: 10px;
+    cursor: pointer;
+}
+.btn.active{
+    background: #553;
+}

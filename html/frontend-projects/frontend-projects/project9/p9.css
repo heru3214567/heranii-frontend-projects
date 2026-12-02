@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=poppin');
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "poppins", sans-serif;
+}
+body{
+    background: #e3f2fd;
+}
+.chatbot{
+    position:fixed;
+    right: 90px;
+    bottom:80px;
+    width: 820;/*
+    background: #fff;
+    border-radius: 150px;
+    box-shadow: 0 0 128px 0 rgb(0, 0,0 ,0.1),
+    0 32px 64px -48px rgb(0, 0,0 ,0.5);*/
+
+}

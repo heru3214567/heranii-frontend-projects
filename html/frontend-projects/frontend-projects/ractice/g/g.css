@@ -1,0 +1,355 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: #0b0714;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ========== HEADER ========== */
+
+.a {
+    max-width: 1000px;
+    margin: 0 auto 45px;
+    padding: 45px 20px;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #211038,
+        #471b54,
+        #20102f
+    );
+
+    border: 1px solid #7544a5;
+    border-radius: 30px;
+
+    box-shadow: 0 10px 35px rgba(126, 34, 206, 0.15);
+
+    animation: fadeDown 0.8s ease both;
+}
+
+#head {
+    margin-bottom: 15px;
+    color: #d9b8ff;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+#head span {
+    color: #bca1d9;
+}
+
+#make {
+    margin-bottom: 15px;
+    font-family: "Franklin Gothic Medium", Arial, sans-serif;
+    font-size: clamp(36px, 6vw, 65px);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#make span {
+    color: #c084fc;
+}
+
+.subtitle {
+    color: #d7c9e8;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.line {
+    width: 90px;
+    height: 4px;
+    margin: 25px auto 0;
+
+    background: linear-gradient(
+        90deg,
+        #a855f7,
+        #ec4899
+    );
+
+    border-radius: 10px;
+}
+
+
+/* ========== MAIN GRID ========== */
+
+.main {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* ========== CARDS ========== */
+
+.card {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 260px;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #1c1030,
+        #321640,
+        #21102f
+    );
+
+    border: 1px solid #65418b;
+    border-radius: 25px;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* Decorative glow */
+
+.card::before {
+    content: "";
+
+    position: absolute;
+    top: -65px;
+    right: -65px;
+
+    width: 150px;
+    height: 150px;
+
+    background: rgba(168, 85, 247, 0.15);
+    border-radius: 50%;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Card hover animation */
+
+.card:hover {
+    transform: translateY(-10px);
+
+    border-color: #c084fc;
+
+    box-shadow: 0 15px 35px rgba(168, 85, 247, 0.2);
+}
+
+.card:hover::before {
+    transform: scale(1.6);
+}
+
+
+/* ========== CIRCULAR LETTERS ========== */
+
+.letter {
+    position: relative;
+    z-index: 1;
+
+    width: 85px;
+    height: 85px;
+
+    margin-bottom: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #d8b4fe,
+        #a855f7
+    );
+
+    color: #1b0a2b;
+
+    font-size: 36px;
+    font-weight: 800;
+
+    box-shadow: 0 5px 20px rgba(168, 85, 247, 0.2);
+
+    transition:
+        transform 0.4s ease,
+        border-radius 0.4s ease,
+        background 0.4s ease;
+}
+
+
+/* Letter hover animation */
+
+.card:hover .letter {
+    transform: rotate(12deg) scale(1.1);
+
+    border-radius: 25%;
+
+    background: linear-gradient(
+        135deg,
+        #f0abfc,
+        #c084fc
+    );
+}
+
+
+/* ========== CARD TEXT ========== */
+
+.card h2 {
+    position: relative;
+    z-index: 1;
+
+    margin-bottom: 12px;
+
+    color: #f3e8ff;
+    font-size: 23px;
+}
+
+.card p {
+    position: relative;
+    z-index: 1;
+
+    max-width: 300px;
+
+    color: #c9bad9;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+
+
+.card-number {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+
+    color: rgba(216, 180, 254, 0.6);
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* ========== FOOTER ========== */
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+
+    text-align: center;
+
+    color: #9d8eae;
+    font-size: 14px;
+}
+
+footer span {
+    color: #e879f9;
+}
+
+
+/* ========== ANIMATIONS ========== */
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ========== TABLETS ========== */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    .a {
+        margin-bottom: 30px;
+        padding: 35px 15px;
+        border-radius: 23px;
+    }
+
+    .main {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        min-height: 240px;
+        padding: 25px 20px;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* ========== SMALL PHONES ========== */
+
+@media (max-width: 380px) {
+
+    #head {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* ========== REDUCED MOTION ACCESSIBILITY ========== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+

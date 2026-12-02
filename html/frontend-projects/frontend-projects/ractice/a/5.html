@@ -1,0 +1,154 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+        <p>Please enter your information below.</p>
+    </header>
+
+    <main>
+
+        <form action="/register" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    minlength="8"
+                    required
+                >
+
+                <br><br>
+
+                <label for="birthday">Date of Birth:</label>
+                <input
+                    type="date"
+                    id="birthday"
+                    name="birthday"
+                    required
+                >
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Education</legend>
+
+                <label for="program">Study Program:</label>
+
+                <select id="program" name="program" required>
+                    <option value="">Choose your program</option>
+                    <option value="software-engineering">
+                        Software Engineering
+                    </option>
+                    <option value="computer-science">
+                        Computer Science
+                    </option>
+                    <option value="information-technology">
+                        Information Technology
+                    </option>
+                </select>
+
+                <br><br>
+
+                <p>Preferred Learning Topics:</p>
+
+                <input
+                    type="checkbox"
+                    id="html"
+                    name="topics"
+                    value="HTML"
+                >
+                <label for="html">HTML</label>
+
+                <input
+                    type="checkbox"
+                    id="css"
+                    name="topics"
+                    value="CSS"
+                >
+                <label for="css">CSS</label>
+
+                <input
+                    type="checkbox"
+                    id="javascript"
+                    name="topics"
+                    value="JavaScript"
+                >
+                <label for="javascript">JavaScript</label>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="message">Tell us about your goals:</label>
+
+                <br><br>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    cols="35"
+                    placeholder="Write your learning goals..."
+                ></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Student Registration Practice Project</p>
+    </footer>
+
+</body>
+
+</html>
+

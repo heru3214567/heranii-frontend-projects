@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+body{
+  background: rgb(11, 3, 57);
+  color: cadetblue;
+
+}
+:root{
+    --main-color:green;
+    --text-color:gray;
+    --card-padding:30px;
+}
+.contact-button{
+    background: rgb(218, 178, 104);
+    border-radius: 30px;
+}
+.logo{
+    
+    padding: 30px;
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(25, 1, 36)
+}
+.logo:hover{
+    background: linear-gradient(135deg, green,blue);
+}
+.navbar{
+    background: linear-gradient(1350deg,wheat,rgb(145, 145, 184));
+    color: wheat;
+    justify-content: space-between;
+    gap: 5px;
+    display: flex;
+    font-size: 20px;
+    padding: 30px;
+    font-weight:bold ;
+    margin: 30px;
+    line-height: 30px;
+    border-radius: 30px;
+    font-family: sans-serif;
+    
+}
+.nav-links{
+    display: flex;
+    justify-content: space-between;
+    gap: 27px;
+
+}
+.navbar:hover{
+    background: 135deg,green,blue;
+}
+.hero{
+    background: rgb(12, 7, 75);
+    margin: 30px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    
+
+    
+}
+
+.hero-content{
+     border-radius: 30px;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow:0 15px,35px, rgb(130, 186, 18);
+    color: rgb(232, 224, 239);
+    border-radius: 30px;
+    background: linear-gradient( 135deg,rgb(1, 5, 48),rgb(211, 117, 230));
+    height: 200px;
+   width: 450px;
+   margin: 30px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+.eyebrow{
+     padding-left: 50px;
+     color: bisque;
+    font-size: 12px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+.description{
+    padding-left: 50px;
+    color: black;
+    font-weight: bold;
+}
+#s{
+padding-right: 40px;
+color: bisque;
+}
+.primary-button{
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    padding-left: 60px;
+}
+.hero-art{
+     border-radius: 30px;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow:0 15px,35px, rgb(130, 186, 18);
+    color: rgb(232, 224, 239);
+    border-radius: 30px;
+    background: linear-gradient( 135deg,rgb(123, 81, 176),rgb(2, 2, 49));
+    height: 200px;
+   width: 300px;
+   margin: 30px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-12deg);
+    padding: 10px;
+}
+.hero-art:hover{
+    background: linear-gradient(135deg,black,purple);
+}
+.q{
+    font-size: 30px;
+    padding: 30px;
+    padding-left: 120px;
+    color: red;
+    font-weight: bold;
+    animation: f 3s ease-in-out infinite;
+}
+#a{
+    color: bisque;
+    font-size: 30px;
+    font-weight: bold;
+
+}
+#b{
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+}
+.services{
+    display: grid;
+    background: linear-gradient(135deg,purple,rgb(17, 2, 42),rgb(27, 157, 31));
+    
+}
+.services .section-heading{
+   justify-content: center;
+    align-items: center;
+    align-items: center;
+}
+.service-grid{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(3,1fr);
+    margin: 30px;
+    padding: 30px;
+    justify-content: space-between;
+    gap: 30px;
+}
+.service-card{
+    background: rgb(1, 1, 19);
+    color: bisque;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    border-radius: 30px;
+    height: 150px;
+    width: 300px;
+}
+.service-number{
+    padding: 80px;
+    margin: 10px;
+    color: cadetblue;
+    font-size: 30px;
+    font-weight: bold;
+}
+.service-card:hover{
+    background: linear-gradient(135deg,rgb(29, 29, 155),rgb(1, 0, 7),rgb(54, 27, 118));
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rebeccapurple;
+}
+.hh{
+    color: rgb(148, 79, 172);
+}
+.projects{
+    background: url(2.png);
+    align-items: center;
+    justify-content: center;
+    padding-left: 20;
+    margin: 30px;
+}
+.eyebrow{
+    padding-left: 500px;
+    padding: 50px;
+    font-size: 30px;
+    font-weight: bold;
+    font-style:inherit;
+    color: bisque;
+}
+.project-grid{
+    display: flex;
+    justify-content: center
+    
+}
+.contact-section{
+    padding-left: 30px;
+    align-items: center;
+    justify-content: center;
+}
+.footer{
+    color: var(--main-color);
+}
+
+@keyframes f{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to{
+        opacity: 1;
+         transform: translateY(0);
+    }
+}

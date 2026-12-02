@@ -1,0 +1,45 @@
+:root {
+    --letter-love: 100vh;
+    --letter: #000000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--letter);
+    overflow: hidden;
+    font-family: 'Arial', sans-serif; 
+}
+
+
+.para_Ti {
+    position: absolute;
+    width: 90%;
+    font-size: 2rem;
+    height: var(--letter-love);
+    left: 50%;
+    transform: translateX(-50%);
+    background: transparent;
+    pointer-events: none; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden-images{
+    position:absolute;
+    width:0;
+    height:0;
+    overflow:hidden;
+    opacity:0;
+}
+
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+}

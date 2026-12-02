@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1b032f, #5c43eb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profile-card{
+    color:#0e3203;
+    background: white;
+    max-width: 320px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(164, 23, 23, 0.15);
+    animation: g 4s ease-out;
+    transform: scale(1.05);
+    
+}
+.profile-card p{
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+.profile-card button{
+    background: #090117;
+    color: rgb(207, 198, 228);
+    padding: 12px 20px;
+    border-radius: 10px;
+    border-radius: 20px;
+    padding: 12px 28px;
+    font-size: 16px
+    ;font-weight: bold;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+.profile-card button:hover{
+    background: #07712e;
+    color: rgb(181, 90, 238);
+    box-shadow: 0 15px 35px rgb(191, 96, 193);
+}
+.profile-image{
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: f 4s ease-in-out infinite;
+}
+.profile-name{
+    color: #0e3203;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+.profile-name:hover{
+    color: #b85ced;
+}
+@keyframes f{
+    0%{
+        transform: translatey(0);
+    }
+    50%{
+        transform: translatey(-10px);
+    }
+    100%{
+        transform: translate(0);
+    }
+}
+@keyframes g{
+    from{
+      opacity: 0;
+      transform: translatey(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translatey(0);
+    }
+}

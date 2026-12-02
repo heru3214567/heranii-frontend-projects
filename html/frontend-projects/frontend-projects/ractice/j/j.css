@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgb(9, 7, 91);
+    color: antiquewhite;
+}
+.navbar{
+    display: flex;
+    padding: 20px;
+    gap: 50px;
+    background: rgb(115, 127, 92);
+    box-shadow: 0 15px 35px rgb(159, 18, 172);
+    border-radius: 30px;
+    margin: 30px;
+}
+.logo{
+    color: #000;
+    font-size: 30px;
+    font-weight: bold;
+}
+.nav-links{
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+     max-width: 1250px;
+    padding: 0 20px;
+    line-height: 1.7;
+    font-size: large;
+    font-weight: bold;
+   
+
+}
+.hero-content{
+    margin-left: 30px;
+
+}
+.tagline{
+    font-size: 15px;
+    font-weight: 400;
+    color: blueviolet;
+
+}
+#s{
+   font-size: 50px;
+   font-weight: bold;
+   margin-bottom: 30px;
+}
+
+.t:hover{
+  background: linear-gradient(1350deg ,rgb(11, 6, 72),rgb(153, 16, 168));
+}
+.hero-description{
+    font-size:medium;
+    margin: 30px;
+}
+.hero-actions{
+    margin: 30px;
+}
+.primary-button{
+    border:  4px solid rgb(7, 1, 18);
+    background: rgb(176, 70, 183);
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 10px;
+    color: white;
+    margin: 20;
+}
+.primary-button:hover{
+    background: rgb(10, 1, 49);
+    transition: 2s ease;
+    transform: translateY(-5px)
+}
+.secondary-button{
+    border:  4px solid rgb(11, 2, 32);
+    background: rgb(176, 70, 183);
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 10px;
+    color: white;
+}
+.secondary-button:hover{
+    background: rgb(10, 1, 49);
+    transition: 1s ease;
+    transform: translateY(10px)
+}
+.stats{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 30px;
+    
+}
+.stat{
+    background: linear-gradient(1350deg,rgb(15, 2, 59),rgb(126, 35, 120));
+     border-radius: 30px;
+     padding: 10px;
+     
+     
+}
+.visual-card card-one{
+    background: #943d3d;
+}
+.services{
+    background: #000;
+}

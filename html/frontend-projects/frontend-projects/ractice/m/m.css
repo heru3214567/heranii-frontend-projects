@@ -1,0 +1,202 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== PAGE ========== */
+body {
+    min-height: 100vh;
+    background: url("heru.png") center / cover no-repeat fixed;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 25px 40px;
+
+    background: linear-gradient(
+        120deg,
+        rgba(17, 2, 42, 0.95),
+        rgba(90, 24, 154, 0.92),
+        rgba(199, 125, 255, 0.85)
+    );
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ========== LOGO ========== */
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 1.2;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #e0a3f4,
+        #ffb3c6
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* ========== NAVIGATION LINKS ========== */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Shared style for all three links */
+.nav-links a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 120px;
+    padding: 14px 20px;
+
+    text-decoration: none;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #5a189a,
+        #9d4edd,
+        #c77dff
+    );
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    transition:
+        background 0.4s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    background: linear-gradient(
+        135deg,
+        #ecae6f,
+        #e84393,
+        #820263
+    );
+
+    transform: translateY(-4px) scale(1.04);
+
+    box-shadow: 0 8px 20px rgba(236, 174, 111, 0.3);
+}
+
+/* Click effect */
+.nav-links a:active {
+    transform: scale(0.96);
+}
+
+/* Keyboard accessibility */
+.nav-links a:focus-visible,
+.profile-button:focus-visible {
+    outline: 3px solid #ffd6ff;
+    outline-offset: 4px;
+}
+
+/* ========== PROFILE BUTTON ========== */
+.profile-button {
+    padding: 13px 24px;
+
+    background: linear-gradient(
+        135deg,
+        #e0a3f4,
+        #ffb3c6,
+        #ffffff
+    );
+
+    color: #240046;
+    font-size: 16px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.profile-button:active {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 179, 198, 0.4);
+}
+
+/* ========== TABLET ========== */
+@media (max-width: 900px) {
+    .navbar {
+        justify-content: center;
+        padding: 25px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 15px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .nav-links a {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .profile-button {
+        width: 100%;
+        max-width: 280px;
+    }
+}

@@ -1,0 +1,99 @@
+/* 1. Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Style the whole page */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #976be8, #74e1b3);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3. Center the card's content */
+.container {
+    padding: 20px;
+}
+
+/* 4. Style the card */
+.project-card {
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(211, 218, 31, 0.15);
+}
+
+/* 5. Style the purple icon */
+.project-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+    animation: f 2s ease-in-out infinite;
+}
+
+/* 6. Style the heading */
+.project-card h1 {
+    color: #6629b7;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* 7. Style the paragraph */
+.project-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* 8. Style the button */
+.project-card button {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.project-card button:hover{
+    background: black;
+    transform: scale(1.05);
+}
+.project-card {
+    background: rgb(221, 188, 241);
+    width: 320px;
+    padding: 30px;
+    animation: fadeIn 3s ease;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(60, 20, 100, 0.15);
+
+    /* Add these two lines */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(60, 20, 100, 0.25);
+}
+@keyframes f{
+    0%{
+      
+        transform: translatey(0);
+    }
+    50%{
+        
+        transform: translatey(-10px);
+    }
+    100%{
+        transform: translate(0);
+    }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Select Seat</title>
+
+<link rel="stylesheet" href="aa.css">
+
+</head>
+
+
+<body>
+
+
+<section class="seat-page">
+
+
+<h1>
+Select Your Seat
+</h1>
+
+
+<h3>
+Flight ET101 | Addis Ababa → Dubai
+</h3>
+
+
+
+<div class="airplane">
+
+
+<div class="row">
+
+<button class="seat">1A</button>
+<button class="seat">1B</button>
+<button class="seat">1C</button>
+<button class="seat">1D</button>
+
+</div>
+
+
+
+<div class="row">
+
+<button class="seat booked">2A</button>
+<button class="seat">2B</button>
+<button class="seat">2C</button>
+<button class="seat">2D</button>
+
+</div>
+
+
+
+<div class="row">
+
+<button class="seat">3A</button>
+<button class="seat">3B</button>
+<button class="seat">3C</button>
+<button class="seat booked">3D</button>
+
+</div>
+
+
+
+
+<div class="row">
+
+<button class="seat">4A</button>
+<button class="seat">4B</button>
+<button class="seat">4C</button>
+<button class="seat">4D</button>
+
+</div>
+
+
+</div>
+
+
+
+<h2 id="selectedSeat">
+Selected Seat: None
+</h2>
+
+
+
+<button id="continueBtn">
+Continue Booking
+</button>
+
+
+
+</section>
+
+
+
+<script>
+
+document.getElementById("name").innerText =
+localStorage.getItem("passengerName");
+
+
+document.getElementById("seat").innerText =
+localStorage.getItem("seat");
+
+
+</script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

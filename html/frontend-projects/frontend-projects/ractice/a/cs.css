@@ -1,0 +1,20 @@
+h1{
+    color: aquamarine;
+    font-size: 30px;
+    font-weight: 100;
+    text-align: center;
+    text-decoration:underline;
+ 
+}
+    
+
+body{
+    background: linear-gradient(1350deg, rgb(211, 177, 204),rgb(82, 7, 70));
+    font-family:Arial, sans-serif;
+}
+button{
+    background-color: rgb(170, 17, 241);
+    color: azure;
+   padding: 6px;
+   border-radius: 25px;
+}
