@@ -1,0 +1,2 @@
+python test_agent.py
+streamlit run streamlit_app.py
